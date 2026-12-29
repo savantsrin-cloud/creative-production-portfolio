@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEAM PORTFOLIO — One Degree Beyond: Find My Way Forward</title>
+  <meta name="description" content="One Degree Beyond — Find My Way Forward. A creative video campaign for 361° by Group 1, Department of Media and Communication (DMC), Royal University of Phnom Penh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --merino: #F5EEDD;
+      --rock-blue: #84B3CE;
+      --venice-blue: #16587B;
+      --venice-dark: #0f3f59;
+      --rock-tint: rgba(132, 179, 206, 0.16);
+      --rock-border: rgba(132, 179, 206, 0.55);
+      --font-display: 'Oswald', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--merino);
+      color: var(--venice-blue);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Subtle editorial grid overlay */
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(22, 88, 123, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 88, 123, 0.045) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Top Nav */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 238, 221, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rock-border);
+    }
+
+    .site-nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 12px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--venice-blue);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.7;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 0 18px;
+      border-radius: var(--radius-pill);
+      background: var(--venice-blue);
+      color: var(--merino);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      background: var(--venice-dark);
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--venice-blue);
+      background: var(--rock-tint);
+      border: 1px solid var(--rock-border);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow--dark {
+      color: var(--merino);
+      background: rgba(132, 179, 206, 0.18);
+      border-color: rgba(132, 179, 206, 0.6);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--venice-blue);
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin-top: 12px;
+      opacity: 0.9;
+    }
+
+    /* Buttons (min 48px height for mobile tap) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 28px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-merino {
+      background: var(--merino);
+      color: var(--venice-blue);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+
+    .btn-merino:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--merino);
+      border: 1.5px solid var(--rock-blue);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(132, 179, 206, 0.16);
+      transform: translateY(-2px);
+    }
+
+    /* 1. HERO SECTION */
+    .hero {
+      position: relative;
+      background-color: var(--venice-blue);
+      color: var(--merino);
+      padding: 64px 0 80px;
+      overflow: hidden;
+    }
+
+    .hero-watermark {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: var(--font-display);
+      font-size: clamp(14rem, 34vw, 32rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--merino);
+      opacity: 0.05;
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+      letter-spacing: -0.04em;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.2rem, 10vw, 6.2rem);
+      font-weight: 700;
+      line-height: 0.94;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--merino);
+      margin: 10px 0 20px;
+    }
+
+    .hero-title span {
+      color: var(--rock-blue);
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      max-width: 600px;
+      color: rgba(245, 238, 221, 0.92);
+      margin-bottom: 18px;
+    }
+
+    .hero-disclaimer {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--rock-blue);
+      border-left: 2px solid var(--rock-blue);
+      padding-left: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Cinema-framed Showreel Block */
+    .showreel-frame {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      background:
+        radial-gradient(circle at 30% 25%, rgba(132, 179, 206, 0.25), transparent 55%),
+        linear-gradient(145deg, #10425d 0%, #0b2d40 100%);
+      border: 1px solid rgba(132, 179, 206, 0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .showreel-frame:hover {
+      transform: translateY(-4px);
+      border-color: var(--merino);
+    }
+
+    /* Film-frame corner crop marks */
+    .crop-mark {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: var(--rock-blue);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .crop-tl { top: 14px; left: 14px; border-width: 2px 0 0 2px; }
+    .crop-tr { top: 14px; right: 14px; border-width: 2px 2px 0 0; }
+    .crop-bl { bottom: 14px; left: 14px; border-width: 0 0 2px 2px; }
+    .crop-br { bottom: 14px; right: 14px; border-width: 0 2px 2px 0; }
+
+    .play-circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--merino);
+      color: var(--venice-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+      transition: transform 0.2s ease;
+    }
+
+    .showreel-frame:hover .play-circle {
+      transform: scale(1.08);
+    }
+
+    .showreel-label {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--merino);
+    }
+
+    .showreel-meta {
+      font-size: 0.85rem;
+      color: var(--rock-blue);
+      margin-top: 6px;
+    }
+
+    /* 2. THE CAMPAIGN */
+    .section {
+      padding: 72px 0;
+    }
+
+    .campaign-summary {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      border: 1px solid var(--rock-border);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, 0.35);
+      overflow: hidden;
+    }
+
+    .summary-col {
+      padding: 28px;
+    }
+
+    .summary-col + .summary-col {
+      border-top: 1px solid var(--rock-border);
+    }
+
+    .summary-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+      color: var(--venice-blue);
+    }
+
+    .summary-col p {
+      font-size: 0.98rem;
+      color: var(--venice-blue);
+      opacity: 0.92;
+    }
+
+    .story-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 48px 0 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--venice-blue);
+    }
+
+    .story-header h3 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .mood-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--rock-blue);
+      color: var(--venice-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* 6 Video Cards Grid (9:16 vertical poster/reel frame) */
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .video-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--venice-blue);
+      border: 1px solid var(--rock-border);
+      box-shadow: 0 10px 28px rgba(22, 88, 123, 0.12);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 38px rgba(22, 88, 123, 0.2);
+    }
+
+    .video-poster {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      max-height: 540px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      background:
+        linear-gradient(180deg, rgba(22, 88, 123, 0.25) 0%, rgba(15, 63, 89, 0.45) 45%, rgba(11, 45, 64, 0.96) 100%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(132, 179, 206, 0.08),
+          rgba(132, 179, 206, 0.08) 10px,
+          transparent 10px,
+          transparent 20px
+        ),
+        var(--venice-blue);
+      color: var(--merino);
+    }
+
+    .video-poster--story2 {
+      background:
+        linear-gradient(180deg, rgba(132, 179, 206, 0.28) 0%, rgba(22, 88, 123, 0.55) 48%, rgba(11, 45, 64, 0.96) 100%),
+        radial-gradient(circle at 80% 18%, rgba(245, 238, 221, 0.18), transparent 45%),
+        #1e6487;
+    }
+
+    .video-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 2;
+    }
+
+    .story-tag {
+      background: var(--rock-blue);
+      color: var(--venice-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    .video-num {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: rgba(245, 238, 221, 0.85);
+      letter-spacing: 0.06em;
+    }
+
+    .video-center-play {
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(245, 238, 221, 0.92);
+      color: var(--venice-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .video-card:hover .video-center-play {
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    .video-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .video-title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      line-height: 1.08;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+      color: var(--merino);
+    }
+
+    .video-desc {
+      font-size: 0.92rem;
+      color: rgba(245, 238, 221, 0.9);
+      margin-bottom: 8px;
+    }
+
+    .video-idea {
+      font-size: 0.84rem;
+      color: var(--rock-blue);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .video-btn {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      min-height: 48px;
+      border-radius: var(--radius-pill);
+      background: var(--merino);
+      color: var(--venice-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      pointer-events: auto;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .video-btn:hover {
+      background: var(--rock-blue);
+      color: var(--venice-dark);
+    }
+
+    /* 3. SERVICES */
+    .services-section {
+      border-top: 1px solid var(--rock-border);
+      border-bottom: 1px solid var(--rock-border);
+    }
+
+    .services-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--rock-tint);
+      border: 1px solid var(--rock-border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--venice-blue);
+    }
+
+    .service-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--venice-blue);
+      color: var(--merino);
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+      color: var(--venice-blue);
+    }
+
+    .service-card p {
+      font-size: 0.96rem;
+      color: var(--venice-blue);
+      opacity: 0.9;
+    }
+
+    /* 4. THE TEAM */
+    .team-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .team-card {
+      background: rgba(255, 255, 255, 0.45);
+      border: 1px solid var(--rock-border);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--venice-blue);
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--venice-blue);
+      border: 3px solid var(--rock-blue);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .team-name {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      color: var(--venice-blue);
+      margin-bottom: 8px;
+    }
+
+    .role-pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--rock-blue);
+      color: var(--venice-dark);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .team-desc {
+      font-size: 0.92rem;
+      opacity: 0.88;
+    }
+
+    /* 5. CONTACT */
+    .contact-section {
+      background: var(--venice-blue);
+      color: var(--merino);
+      padding: 72px 0;
+    }
+
+    .contact-card {
+      border: 1px solid rgba(132, 179, 206, 0.55);
+      border-radius: var(--radius-lg);
+      padding: 36px 24px;
+      background: rgba(15, 63, 89, 0.45);
+    }
+
+    .contact-card .section-title {
+      color: var(--merino);
+      margin-bottom: 16px;
+    }
+
+    .contact-template {
+      font-size: clamp(1rem, 2.2vw, 1.15rem);
+      line-height: 1.7;
+      color: rgba(245, 238, 221, 0.94);
+      max-width: 780px;
+      margin-bottom: 28px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* 6. CREDITS / FOOTER */
+    .credits-footer {
+      background: var(--venice-dark);
+      color: var(--merino);
+      border-top: 1px solid var(--rock-blue);
+      padding: 48px 0 40px;
+      font-size: 0.9rem;
+    }
+
+    .credits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+
+    .credits-footer h4 {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--rock-blue);
+      margin-bottom: 8px;
+    }
+
+    .credits-footer p {
+      color: rgba(245, 238, 221, 0.85);
+      line-height: 1.6;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      border-top: 1px solid rgba(132, 179, 206, 0.25);
+      font-size: 0.82rem;
+      color: var(--rock-blue);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Video Modal Player */
+    .video-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(11, 45, 64, 0.9);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .video-modal.open {
+      display: flex;
+    }
+
+    .video-modal-box {
+      width: 100%;
+      max-width: 900px;
+      background: var(--venice-dark);
+      border: 1px solid var(--rock-blue);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .video-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(132, 179, 206, 0.35);
+      color: var(--merino);
+    }
+
+    .video-modal-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .video-modal-close {
+      min-width: 40px;
+      min-height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--rock-blue);
+      background: transparent;
+      color: var(--merino);
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    .video-modal-close:hover {
+      background: rgba(132, 179, 206, 0.2);
+    }
+
+    .video-modal-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border: 0;
+      display: block;
+    }
+
+    .video-modal-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 20px;
+      font-size: 0.85rem;
+      color: var(--rock-blue);
+    }
+
+    .video-modal-footer a {
+      color: var(--merino);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    /* Subtle Scroll-Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Editorial Intro Preloader */
+    .preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: var(--venice-blue);
+      color: var(--merino);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      transition: transform 0.75s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.6s ease;
+    }
+
+    .preloader.is-done {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .preloader-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rock-blue);
+      margin-bottom: 12px;
+    }
+
+    .preloader-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 7vw, 4.4rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+
+    .preloader-bar-wrap {
+      width: min(320px, 78vw);
+      height: 3px;
+      background: rgba(132, 179, 206, 0.28);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .preloader-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--merino);
+      border-radius: var(--radius-pill);
+      transition: width 0.12s linear;
+    }
+
+    .preloader-count {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      color: var(--rock-blue);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .preloader {
+        display: none;
+      }
+    }
+
+    /* Minimalist Top Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--rock-blue);
+      z-index: 200;
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+
+    /* Sticky Nav Active Link Indicator */
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--venice-blue);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Hero Watermark Subtle Drift */
+    @keyframes watermarkDrift {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-48%, -52%) scale(1.03); }
+    }
+
+    .hero-watermark {
+      animation: watermarkDrift 16s ease-in-out infinite;
+    }
+
+    /* Minimalist Typing Effect Cursor */
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 0.9em;
+      background: var(--rock-blue);
+      margin-left: 6px;
+      vertical-align: middle;
+      animation: blinkCursor 0.85s steps(2, start) infinite;
+    }
+
+    @keyframes blinkCursor {
+      to { opacity: 0; }
+    }
+
+    /* Simple toast for placeholder video links */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--venice-dark);
+      color: var(--merino);
+      border: 1px solid var(--rock-blue);
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      z-index: 999;
+      text-align: center;
+      max-width: 92vw;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Responsive breakpoints */
+    @media (min-width: 640px) {
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-card {
+        padding: 48px 44px;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .hero {
+        padding: 88px 0 100px;
+      }
+      .hero-inner {
+        grid-template-columns: 1fr;
+        max-width: 820px;
+      }
+      .video-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .campaign-summary {
+        grid-template-columns: 1fr 1fr;
+      }
+      .summary-col + .summary-col {
+        border-top: none;
+        border-left: 1px solid var(--rock-border);
+      }
+      .team-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+      .credits-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Intro Loading Screen -->
+  <div id="preloader" class="preloader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="preloader-eyebrow">361° · One Degree Beyond</div>
+    <div class="preloader-title">Team Portfolio</div>
+    <div class="preloader-bar-wrap">
+      <div id="preloaderBar" class="preloader-bar"></div>
+    </div>
+    <div id="preloaderCount" class="preloader-count">0%</div>
+  </div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-nav">
+    <div class="container">
+      <a href="#top" class="nav-brand">TEAM PORTFOLIO</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#campaign">Videos</a>
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#team">Team</a>
+        <a href="#credits">Credits</a>
+      </nav>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-watermark" aria-hidden="true">361°</div>
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow eyebrow--dark">TEAM PORTFOLIO</span>
+          <h1 class="hero-title">We Create Stories.<br /><span>We Inspire Movement.</span></h1>
+          <p class="hero-sub">
+            We are a creative video production team turning ideas into meaningful visual stories. Through creative storytelling, thoughtful production, and engaging visuals, we help brands communicate their messages and connect with their audiences.
+          </p>
+          <p class="hero-disclaimer">
+            Concept campaign for 361°, created by Group 1 at the Department of Media and Communication (DMC), RUPP.
+          </p>
+          <div class="hero-actions">
+            <a href="#campaign" class="btn btn-merino">Explore Our Work</a>
+            <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THE CAMPAIGN -->
+    <section id="campaign" class="section grid-bg">
+      <div class="container">
+        <span class="eyebrow">The Videos</span>
+        <h2 class="section-title">One Degree Beyond — Find My Way Forward</h2>
+        <p class="section-lead">
+          A Creative Video Campaign for <strong>361°</strong>. Everyone faces different challenges, but progress can begin with one small step.
+        </p>
+
+        <div class="campaign-summary">
+          <div class="summary-col">
+            <h3>Inspired by 361°</h3>
+            <p>
+              Inspired by 361°'s <strong>“One Degree Beyond”</strong> philosophy, this campaign explores personal challenges, friendship, motivation, and the importance of moving forward.
+            </p>
+          </div>
+          <div class="summary-col">
+            <h3>Two Stories · Six Short Videos</h3>
+            <p>
+              Through two stories and six short videos, we use humour, relatable experiences, and meaningful moments to encourage people to embrace their own journey and stay active.
+            </p>
+          </div>
+        </div>
+
+        <!-- STORY 01 SECTION -->
+        <div class="story-block" style="margin-top: 56px;">
+          <div class="story-header" style="margin-top: 0;">
+            <h3>Story 01 — THE MIX-UP</h3>
+            <span class="mood-badge">Funny Moments. Unexpected Challenges. One Big Surprise.</span>
+          </div>
+          <p style="margin-bottom: 18px; max-width: 780px; opacity: 0.92;">
+            This story follows a young person dealing with unexpected health news through funny reactions, physical comedy, and a surprising twist.
+          </p>
+          <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--venice-blue); opacity: 0.78; margin-bottom: 16px;">
+            STORY 01 / 03 VIDEOS
+          </p>
+
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-poster">
+                <div class="video-top">
+                  <span class="story-tag">Story 01 · The Mix-Up</span>
+                  <span class="video-num">01 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">The Big Decision</h4>
+                  <p class="video-idea">The Day Everything Changed</p>
+                  <p class="video-desc">After receiving shocking health news, a young person struggles to accept the situation through a series of funny and dramatic reactions.</p>
+                  <a href="https://youtube.com/shorts/bZ0rqmoXnY4?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 01</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-poster">
+                <div class="video-top">
+                  <span class="story-tag">Story 01 · The Mix-Up</span>
+                  <span class="video-num">02 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">The Unexpected Challenge</h4>
+                  <p class="video-idea">Small Steps Still Count</p>
+                  <p class="video-desc">Trying to get back on their feet, the character faces funny challenges while learning that progress starts with small steps.</p>
+                  <a href="https://youtube.com/shorts/0Zhk1K80OAg?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 02</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-poster">
+                <div class="video-top">
+                  <span class="story-tag">Story 01 · The Mix-Up</span>
+                  <span class="video-num">03 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">One More Try</h4>
+                  <p class="video-idea">The Big Plot Twist</p>
+                  <p class="video-desc">Just when life starts feeling normal again, an unexpected phone call changes everything and brings a surprising twist.</p>
+                  <a href="https://youtube.com/shorts/BdMSm4RsKFM?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 03</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- DIVIDER -->
+        <hr style="border: 0; border-top: 2px solid var(--rock-border); margin: 72px 0;" />
+
+        <!-- STORY 02 SECTION -->
+        <div class="story-block">
+          <div class="story-header" style="margin-top: 0;">
+            <h3>Story 02 — FINDING MY PACE</h3>
+            <span class="mood-badge">Friendship. Motivation. Moving Forward.</span>
+          </div>
+          <p style="margin-bottom: 18px; max-width: 780px; opacity: 0.92;">
+            This story follows a student who rediscovers motivation and confidence through friendship, sports, and an active lifestyle.
+          </p>
+          <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--venice-blue); opacity: 0.78; margin-bottom: 16px;">
+            STORY 02 / 03 VIDEOS
+          </p>
+
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-poster video-poster--story2">
+                <div class="video-top">
+                  <span class="story-tag">Story 02 · Finding My Pace</span>
+                  <span class="video-num">01 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">Stuck in the Same Day</h4>
+                  <p class="video-idea">Breaking the Routine</p>
+                  <p class="video-desc">Feeling bored and unmotivated, a student gets caught in the same daily routine until an unexpected encounter sparks a change.</p>
+                  <a href="https://youtube.com/shorts/NpEgOuA4siU?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 04</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-poster video-poster--story2">
+                <div class="video-top">
+                  <span class="story-tag">Story 02 · Finding My Pace</span>
+                  <span class="video-num">02 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">A Small Connection</h4>
+                  <p class="video-idea">The Beginning of Friendship</p>
+                  <p class="video-desc">A shared interest in 361° brings two students together, turning a simple conversation into the beginning of a new friendship.</p>
+                  <a href="https://youtube.com/shorts/JndaFTr-4FA?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 05</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-poster video-poster--story2">
+                <div class="video-top">
+                  <span class="story-tag">Story 02 · Finding My Pace</span>
+                  <span class="video-num">03 / 03</span>
+                </div>
+                <div class="video-center-play" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="video-content">
+                  <h4 class="video-title">Moving at My Own Pace</h4>
+                  <p class="video-idea">Progress Together</p>
+                  <p class="video-desc">Through friendship and shared activities, a student slowly regains confidence and discovers the joy of moving forward at their own pace.</p>
+                  <a href="https://youtube.com/shorts/GvGvkP2KQg4?feature=share" target="_blank" rel="noopener noreferrer" class="video-btn">Watch Video 06</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <span class="eyebrow">Our Services</span>
+        <h2 id="servicesTypingTitle" class="section-title" data-text="Creative Production, From Concept to Screen.">Creative Production, From Concept to Screen.</h2>
+        <p class="section-lead">
+          We provide creative video production services that help brands communicate their messages through engaging stories and visual content. From the initial idea to the final edit, we focus on creating videos that connect with audiences and communicate with purpose.
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-num">01</div>
+            <h3>Brand Storytelling &amp; Commercial Videos</h3>
+            <p>We create short-form brand videos that communicate your identity, values, and message through compelling storytelling. Rather than relying on direct promotion, we develop relatable stories that capture attention and build meaningful connections with audiences.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <h3>Social Media Video Production</h3>
+            <p>We produce engaging vertical videos of up to 60 seconds, designed for mobile-first platforms such as TikTok, Instagram Reels, and Facebook. Our videos help brands communicate effectively and engage with their audiences.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <h3>Creative Concept &amp; Scriptwriting</h3>
+            <p>We transform your ideas into clear and engaging stories. From developing creative concepts to writing dialogue and planning scenes, we create scripts that communicate your message and support your production goals.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">04</div>
+            <h3>On-Location Video Production</h3>
+            <p>We bring stories to life through on-location filming. By capturing real people, environments, and activities, we create authentic visual content using thoughtful camera angles, composition, and natural performances.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">05</div>
+            <h3>Video Editing &amp; Post-Production</h3>
+            <p>We turn raw footage into polished and engaging videos. Our editing process includes selecting shots, arranging scenes, adding music, sound effects, transitions, text, and brand elements to create a professional final product.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR APPROACH -->
+    <section id="approach" class="section" style="background: var(--venice-blue); color: var(--merino);">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Our Approach</span>
+        <h2 class="section-title" style="color: var(--merino);">More Than Just Making Videos.</h2>
+        <p class="section-lead" style="color: rgba(245, 238, 221, 0.92); max-width: 720px;">
+          We believe good video content should do more than show a product or service. It should communicate a message, create an emotional connection, and leave a lasting impression.
+        </p>
+        <p class="section-lead" style="color: rgba(245, 238, 221, 0.92); max-width: 720px;">
+          Our approach combines research, creative storytelling, and visual production to create content that connects brands with people.
+        </p>
+        <p style="font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.4rem); text-transform: uppercase; letter-spacing: 0.04em; color: var(--rock-blue); margin-top: 28px;">
+          Understand. Create. Connect.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. THE TEAM -->
+    <section id="team" class="section grid-bg">
+      <div class="container">
+        <span class="eyebrow">Our Team</span>
+        <h2 class="section-title">Meet the People Behind the Work.</h2>
+        <p class="section-lead">
+          Every successful production is built on teamwork. Each member brings different skills and responsibilities to the creative process, working together to ensure every project is well-planned, creative, and delivered on time.
+        </p>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="avatar"><img src="images/seak-meihouy.jpg" alt="Seak Meihouy" /></div>
+            <div class="team-name">SEAK MEIHOUY</div>
+            <span class="role-pill">Writer &amp; Script Developer</span>
+            <p class="team-desc">Develops creative concepts and writes engaging scripts that communicate brand messages clearly through meaningful and relatable stories.</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><img src="images/mon-dane.jpg" alt="Mon Dane" /></div>
+            <div class="team-name">MON DANE</div>
+            <span class="role-pill">Project Lead</span>
+            <p class="team-desc">Oversees the entire project, coordinates team communication, manages schedules, and ensures that tasks and project objectives are completed on time.</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><img src="images/touch-soranya.jpg" alt="Touch Soranya" /></div>
+            <div class="team-name">TOUCH SORANYA</div>
+            <span class="role-pill">Video Editor</span>
+            <p class="team-desc">Oversees video editing and post-production, ensuring that the final content is polished, visually consistent, and engaging.</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><img src="images/srin-savant.jpg" alt="Srin Savant" style="object-position: center 42%;" /></div>
+            <div class="team-name">SRIN SAVANT</div>
+            <span class="role-pill">Video Production Lead</span>
+            <p class="team-desc">Leads the filming process, plans production activities, operates the camera, and ensures that every shot supports the story.</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><img src="images/yi-sothearoth.jpg" alt="Yi Sothearoth" /></div>
+            <div class="team-name">YI SOTHEAROTH</div>
+            <span class="role-pill">Video Production Assistant</span>
+            <p class="team-desc">Supports filming activities, prepares production equipment, assists with on-location arrangements, and helps the production team work smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <span class="eyebrow eyebrow--dark">Contact Us</span>
+          <h2 class="section-title">Have a Project in Mind?</h2>
+          <p class="contact-template">
+            Would you like a video for your business? Send us a short message with: what the video is for, who it is for, when you need it, and your budget range.
+            <br /><br />
+            <strong>Email:</strong> savant.srin@gmail.com<br />
+            <strong>Telegram:</strong> @parcooo &nbsp;·&nbsp; <strong>Phone:</strong> 068 22 6666<br /><br />
+            <em>Let's bring your ideas to life through creative storytelling.</em>
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:savant.srin@gmail.com" class="btn btn-merino">Email Our Group</a>
+            <a href="tel:068226666" class="btn btn-outline-light">Call: 068 22 6666</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CREDITS -->
+  <footer id="credits" class="credits-footer">
+    <div class="container">
+      <div class="credits-grid">
+        <div>
+          <h4>Credits &amp; Acknowledgements</h4>
+          <p>Behind Every Story Is a Team. We would like to thank everyone who contributed their time, creativity, and support throughout this project. Your contributions helped bring our ideas to life.</p>
+        </div>
+        <div>
+          <h4>01 — Project Details</h4>
+          <ul style="list-style: none; display: grid; gap: 6px; font-size: 0.88rem; color: rgba(245, 238, 221, 0.9);">
+            <li><strong>Brand</strong> — 361°</li>
+            <li><strong>Campaign</strong> — One Degree Beyond: Find My Way Forward</li>
+            <li><strong>Course</strong> — Digital Storytelling</li>
+            <li><strong>Department</strong> — Media &amp; Communication (DMC)</li>
+            <li><strong>Faculty</strong> — Social Sciences &amp; Humanities</li>
+            <li><strong>University</strong> — Royal University of Phnom Penh (RUPP)</li>
+            <li><strong>Produced by</strong> — Group 1</li>
+          </ul>
+        </div>
+        <div>
+          <h4>02 — Music Credits</h4>
+          <ul style="list-style: none; display: grid; gap: 5px; font-size: 0.84rem; color: rgba(245, 238, 221, 0.9);">
+            <li><strong>01.</strong> Engines — Fickle Hills <span style="color: var(--rock-blue);">(unknown)</span></li>
+            <li><strong>02.</strong> Free our fallen — Secession Studio <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>03.</strong> 010: The people from the city aren't looking too pretty — Berry States of Mind <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>04.</strong> Our world — Ashamaluev music <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>05.</strong> Rain falling through silence — andriii g <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>06.</strong> Smile on the walk — RomanSenykMusic <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>07.</strong> The follow up — Fashiy <span style="color: var(--rock-blue);">(unknown)</span></li>
+            <li><strong>08.</strong> Crossroads — Lowmile <span style="color: var(--rock-blue);">(unknown)</span></li>
+            <li><strong>09.</strong> Make me happy — Ikoliks AJ <span style="color: var(--rock-blue);">(yes)</span></li>
+            <li><strong>10.</strong> The last golden light — andriii g <span style="color: var(--rock-blue);">(yes)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TEAM PORTFOLIO. All Rights Reserved.</span>
+        <span>One Degree Beyond — Find My Way Forward</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="videoModal" class="video-modal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" onclick="if(event.target===this) closeVideoModal()">
+    <div class="video-modal-box">
+      <div class="video-modal-header">
+        <span id="videoModalTitle" class="video-modal-title">Video Player</span>
+        <button type="button" class="video-modal-close" aria-label="Close video" onclick="closeVideoModal()">&times;</button>
+      </div>
+      <iframe id="videoModalFrame" class="video-modal-frame" src="" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      <div class="video-modal-footer">
+        <span>If the player does not load, make sure the file is set to "Anyone with the link" in Google Drive.</span>
+        <a id="videoModalDirect" href="#" target="_blank" rel="noopener noreferrer">Open in Google Drive</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    let toastTimer;
+    function showNotice(message) {
+      const el = document.getElementById('toast');
+      el.textContent = message;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+    }
+
+    function handleVideoClick(event, label) {
+      event.preventDefault();
+      showNotice(label + ' — paste your unlisted YouTube/Vimeo link into href.');
+    }
+
+    function getEmbedUrl(url) {
+      const ytMatch = url.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]+)/) || url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]+)/);
+      if (ytMatch) {
+        return `https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1&rel=0`;
+      }
+      const driveMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/);
+      if (driveMatch) {
+        return `https://drive.google.com/file/d/${driveMatch[1]}/preview`;
+      }
+      return url;
+    }
+
+    function openVideoModal(title, url) {
+      const modal = document.getElementById('videoModal');
+      document.getElementById('videoModalTitle').textContent = title;
+      document.getElementById('videoModalFrame').src = getEmbedUrl(url);
+      document.getElementById('videoModalDirect').href = url;
+      document.getElementById('videoModalDirect').textContent = url.includes('youtube') ? 'Open on YouTube' : 'Open in Google Drive';
+      modal.classList.add('open');
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      modal.classList.remove('open');
+      document.getElementById('videoModalFrame').src = '';
+    }
+
+    // Make every entire video card AND button reliably open its YouTube Short
+    document.querySelectorAll('.video-card').forEach(card => {
+      const link = card.querySelector('.video-btn');
+      if (!link) return;
+      const href = link.getAttribute('href');
+      if (!href || href === '#') return;
+      card.style.cursor = 'pointer';
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('.video-btn')) return; // let native <a> click work
+        window.open(href, '_blank', 'noopener,noreferrer');
+      });
+    });
+
+    // Brief, smooth editorial preloader
+    (function runPreloader() {
+      const preloader = document.getElementById('preloader');
+      const bar = document.getElementById('preloaderBar');
+      const count = document.getElementById('preloaderCount');
+      if (!preloader || !bar || !count) return;
+      let progress = 0;
+      const timer = setInterval(() => {
+        progress = Math.min(100, progress + Math.floor(Math.random() * 14) + 8);
+        bar.style.width = progress + '%';
+        count.textContent = progress + '%';
+        if (progress >= 100) {
+          clearInterval(timer);
+          setTimeout(() => {
+            preloader.classList.add('is-done');
+            setTimeout(() => preloader.remove(), 800);
+          }, 220);
+        }
+      }, 65);
+    })();
+
+    // Minimalist scroll progress bar & active nav indicator
+    const progressEl = document.getElementById('scrollProgress');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const trackedSections = Array.from(navLinks)
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressEl && docHeight > 0) {
+        progressEl.style.width = Math.min(100, (scrollTop / docHeight) * 100) + '%';
+      }
+      let currentId = '';
+      trackedSections.forEach(sec => {
+        if (scrollTop >= sec.offsetTop - 160) currentId = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      });
+    }, { passive: true });
+
+    // Typing effect on Our Services headline when scrolled into view
+    const typingEl = document.getElementById('servicesTypingTitle');
+    if (typingEl && 'IntersectionObserver' in window) {
+      const fullText = typingEl.getAttribute('data-text') || typingEl.textContent;
+      typingEl.textContent = '';
+      const cursor = document.createElement('span');
+      cursor.className = 'typing-cursor';
+      typingEl.appendChild(cursor);
+
+      let started = false;
+      const typeObs = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !started) {
+            started = true;
+            obs.unobserve(entry.target);
+            let i = 0;
+            const typer = setInterval(() => {
+              typingEl.insertBefore(document.createTextNode(fullText[i]), cursor);
+              i++;
+              if (i >= fullText.length) {
+                clearInterval(typer);
+              }
+            }, 38);
+          }
+        });
+      }, { threshold: 0.35 });
+      typeObs.observe(typingEl);
+    }
+
+    // Subtle scroll-reveal animation
+    const revealTargets = document.querySelectorAll(
+      '.campaign-summary, .story-header, .video-card, .service-card, .team-card, .contact-card'
+    );
+    revealTargets.forEach((el, idx) => {
+      el.classList.add('reveal');
+      if (el.classList.contains('video-card') || el.classList.contains('service-card') || el.classList.contains('team-card')) {
+        const delay = (idx % 3) + 1;
+        if (delay <= 2) el.classList.add('reveal-delay-' + delay);
+      }
+    });
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealTargets.forEach(el => observer.observe(el));
+    } else {
+      revealTargets.forEach(el => el.classList.add('is-visible'));
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeVideoModal();
+    });
+  </script>
+</body>
+</html>
